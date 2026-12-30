@@ -51,6 +51,22 @@
         .email-button-wrap { margin: 26px 0 0; }
         .email-login-hint { margin: 0 0 10px; color: #7c8794; font-size: 11px; line-height: 1.8; }
         .email-button { display: inline-block; padding: 12px 28px; border: 1px solid #a22c36; border-radius: 4px; background: #a22c36; color: #ffffff !important; font-size: 14px; font-weight: 700; line-height: 1.6; text-align: center; text-decoration: none; }
+        .mail-greeting { margin: 0 0 6px; color: #344455; font-size: 14px; line-height: 1.9; }
+        .mail-status { width: 100%; margin: 24px 0 0; border-radius: 8px; }
+        .mail-status-cell { padding: 14px 18px; border-radius: 8px; }
+        .mail-status-icon { width: 28px; padding-right: 12px; vertical-align: middle; }
+        .mail-status-icon img { display: block; width: 26px; height: 26px; border: 0; }
+        .mail-status-text { vertical-align: middle; color: #1f3a2d; font-size: 14px; font-weight: 700; line-height: 1.7; }
+        .mail-status-returned .mail-status-text { color: #7a5618; }
+        .mail-comment { width: 100%; margin: 22px 0 0; border: 1px solid #e9dcc3; border-radius: 8px; background: #fdf9f2; }
+        .mail-comment-head { padding: 18px 20px 0; }
+        .mail-comment-icon { width: 24px; padding-right: 10px; vertical-align: middle; }
+        .mail-comment-icon img { display: block; width: 20px; height: 20px; border: 0; }
+        .mail-comment-title { vertical-align: middle; color: #7a5618; font-size: 13px; font-weight: 700; line-height: 1.7; }
+        .mail-comment-body { padding: 8px 20px 18px; color: #4a3b24; font-size: 14px; line-height: 1.95; overflow-wrap: anywhere; word-wrap: break-word; }
+        .mail-cta { width: 100%; margin: 26px 0 0; }
+        .mail-cta-cell { background: #a22c36; border-radius: 5px; }
+        .mail-cta-link { display: block; padding: 14px 28px; border: 0; border-radius: 5px; background: #a22c36; color: #ffffff !important; font-size: 14px; font-weight: 700; line-height: 1.6; text-align: center; text-decoration: none; }
         .email-footer { padding: 23px 46px 26px; border-top: 1px solid #e8e4de; background: #fbfaf8; }
         .email-footer p { margin: 0; color: #7c8794; font-size: 11px; line-height: 1.95; }
         .email-footer .email-footer-brand { margin: 0 0 8px; color: #171b1e; font-family: Arial, sans-serif; font-size: 14px; font-weight: 700; }
@@ -77,6 +93,10 @@
             .email-button { display: block !important; }
             .progress-copy { width: 80px !important; padding-left: 6px !important; }
             .progress-connector { padding: 0 6px !important; }
+            .mail-status-cell { padding: 12px 14px !important; }
+            .mail-comment-head { padding: 14px 16px 0 !important; }
+            .mail-comment-body { padding: 8px 16px 14px !important; }
+            .mail-cta-link { padding: 14px 18px !important; }
         }
     </style>
 </head>
